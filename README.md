@@ -15,3 +15,7 @@
 | P4 Disjoint congruence classes | C1–C4 solved; C5 certified K* = 14, with k = 24, 30 decided; C6 partial (k = 32, 38, 42) |
 
 `p2/` holds the working code of our P2 search pipeline: an exact evaluator, a SAT model and local search.
+
+## License
+
+MIT License, see [`LICENSE`](LICENSE). The problem statements quoted in the write-ups belong to the hackathon organizers and are not covered by this license.
